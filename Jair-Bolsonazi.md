@@ -30,3 +30,4 @@ Bolsonaro pede o FUZILAMENTO de FHC – o parlamentar já tinha defendido tantos
 
 ## DOCUMENTOS PÚBLICOS
 <a href="https://github.com/rafakio/wikidossie/blob/master/MSC%20373.pdf">Projeto de Lei Parlamentar</a>
+<a href="https://github.com/rafakio/wikidossie/blob/master/6.1.3.1%20-%20Despesas%20por%20Acao%20Orcamentaria%20-%20RP6%20-%20MPF%20Jun%2015.pdf>Despesas por Acao Orcamentaria - RP6 - MPF Jun 15</a>
